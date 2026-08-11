@@ -4,6 +4,7 @@ public class main {
         Queue queue = new Queue();
         queue.enqueue(5);
         queue.enqueue(a);
+
         while (!queue.isEmpty()) {
             System.out.println(queue.dequeue());
         }

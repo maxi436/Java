@@ -1,3 +1,9 @@
+/*  This class uses Object[] arrays.
+ *   To add multiple objects at once, make sure those are inside an
+ *     Object[] array.
+ */
+
+
 public class Stack {
     Object[] values;
 
