@@ -1,12 +1,9 @@
-public class main {
-    public void main() {
-        Object[] a = {0,1,2,3,4};
-        Queue queue = new Queue();
-        queue.enqueue(5);
-        queue.enqueue(a);
+import java.util.Arrays;
 
-        while (!queue.isEmpty()) {
-            System.out.println(queue.dequeue());
-        }
+public class main {
+    public static void main(String[] args) {
+        int[] a = {4,0,1,2,3};
+        a = insertionSort.insertionSort(a);
+        System.out.println(Arrays.toString(a));
     }
 }
