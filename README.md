@@ -1,4 +1,10 @@
 ```Java
+//SORT
+int[] insertionSort(int[])
+int[] mergeSort(int[])
+int[] merge(int[], int[])
+```
+```Java
 //QUEUE
 void enqueue(Object)
 void enqueue(Object[])
